@@ -1,4 +1,4 @@
-# Luke Jordan | Cybersecurity Portfolio
+# Lucas Jordan | Cybersecurity Portfolio
 
 ## About Me
 Aspiring cybersecurity professional with hands-on experience in Linux, networking, security analysis, and incident response labs. Currently building practical skills in cybersecurity operations, system security, and threat detection through projects, labs, and continuous learning.
